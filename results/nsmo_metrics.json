@@ -1,0 +1,294 @@
+{
+  "cohort_flow": {
+    "complete_four_snapshot_sensitivity": {
+      "events": 34,
+      "n": 15894,
+      "prevalence": 0.002139172014596703
+    },
+    "excluded_labeled_feature_rows": 1,
+    "invalid_or_subyear_feature_rows": 7,
+    "label_status": {
+      "censored_or_missing": 45443,
+      "immature": 970,
+      "observed_event": 85,
+      "observed_negative": 15861
+    },
+    "retained_rows": 15945,
+    "source_rows": 62359,
+    "test_source_coverage": {
+      "by_audit_dimension": {
+        "respondent_ethnicity": {
+          "Hispanic or Latino": {
+            "n": 1105,
+            "retained": 335,
+            "retention_rate": 0.3031674208144796
+          },
+          "Not Hispanic or Latino": {
+            "n": 9594,
+            "retained": 2775,
+            "retention_rate": 0.2892432770481551
+          },
+          "unknown": {
+            "status": "suppressed"
+          }
+        },
+        "respondent_race": {
+          "All other races (including multiracial)": {
+            "n": 459,
+            "retained": 144,
+            "retention_rate": 0.3137254901960784
+          },
+          "Asian only": {
+            "n": 734,
+            "retained": 203,
+            "retention_rate": 0.276566757493188
+          },
+          "Black or African American only": {
+            "n": 919,
+            "retained": 257,
+            "retention_rate": 0.279651795429815
+          },
+          "White only": {
+            "n": 8587,
+            "retained": 2506,
+            "retention_rate": 0.29183649703039477
+          },
+          "unknown": {
+            "status": "suppressed"
+          }
+        },
+        "respondent_sex": {
+          "Female": {
+            "n": 4999,
+            "retained": 1506,
+            "retention_rate": 0.30126025205041007
+          },
+          "Male": {
+            "n": 5700,
+            "retained": 1604,
+            "retention_rate": 0.2814035087719298
+          },
+          "unknown": {
+            "status": "suppressed"
+          }
+        }
+      },
+      "mature_source_records": 10783,
+      "retained_records": 3132
+    }
+  },
+  "feature_allowlist": [
+    "loan_to_value",
+    "debt_to_income",
+    "loan_term_months",
+    "interest_rate"
+  ],
+  "held_out": {
+    "average_precision": 0.016449592478658123,
+    "brier": 0.008856805202627015,
+    "confusion": {
+      "fn": 10,
+      "fp": 1399,
+      "tn": 1705,
+      "tp": 18
+    },
+    "false_positive_rate": 0.45070876288659795,
+    "n": 3132,
+    "precision": 0.012702893436838392,
+    "prevalence": 0.008939974457215836,
+    "recall": 0.6428571428571429,
+    "roc_auc": 0.6439904731222386
+  },
+  "outcome": "90+ days past due or listed adverse status at any of four quarter-end snapshots after origination month, within 12 months",
+  "partitions": {
+    "test": {
+      "events": 28,
+      "first": "2022-02",
+      "last": "2024-09",
+      "n": 3132,
+      "prevalence": 0.008939974457215836
+    },
+    "train": {
+      "events": 40,
+      "first": "2013-01",
+      "last": "2017-12",
+      "n": 7446,
+      "prevalence": 0.005372011818426001
+    },
+    "validation": {
+      "events": 9,
+      "first": "2019-03",
+      "last": "2020-12",
+      "n": 2627,
+      "prevalence": 0.0034259611724400457
+    }
+  },
+  "prior_held_out": {
+    "average_precision": 0.008939974457215836,
+    "brier": 0.008872781671311968,
+    "confusion": {
+      "fn": 28,
+      "fp": 0,
+      "tn": 3104,
+      "tp": 0
+    },
+    "false_positive_rate": 0.0,
+    "n": 3132,
+    "precision": 0.0,
+    "prevalence": 0.008939974457215836,
+    "recall": 0.0,
+    "roc_auc": 0.5
+  },
+  "purged_rows": 2740,
+  "release": "FHFA/CFPB NSMO PUF, 2026-05-27",
+  "research_threshold": 0.008108164629116588,
+  "seed": 42,
+  "selected": "logistic",
+  "sha256": "fc3a4038510c921bfdae53aeb3960767e331c38276c9bd226b0d8a0375e96cab",
+  "source": "audited_research_data",
+  "subgroup_audit": {
+    "respondent_ethnicity": {
+      "fpr_gap": null,
+      "groups": {
+        "Hispanic or Latino": {
+          "status": "suppressed"
+        },
+        "Not Hispanic or Latino": {
+          "average_precision": 0.016774714037690798,
+          "brier": 0.009278975693980857,
+          "confusion": {
+            "fn": 10,
+            "fp": 1193,
+            "tn": 1556,
+            "tp": 16
+          },
+          "false_positive_rate": 0.43397599126955255,
+          "fpr_ci95": [
+            0.41555357523406256,
+            0.4525826740087442
+          ],
+          "n": 2775,
+          "precision": 0.013234077750206782,
+          "prevalence": 0.009369369369369369,
+          "recall": 0.6153846153846154,
+          "recall_ci95": [
+            0.4253485008511553,
+            0.7757140556428721
+          ],
+          "roc_auc": 0.6347622911828077
+        },
+        "unknown": {
+          "status": "suppressed"
+        }
+      },
+      "recall_gap": null,
+      "status": "descriptive_only"
+    },
+    "respondent_race": {
+      "fpr_gap": null,
+      "groups": {
+        "All other races (including multiracial)": {
+          "status": "suppressed"
+        },
+        "Asian only": {
+          "status": "suppressed"
+        },
+        "Black or African American only": {
+          "status": "suppressed"
+        },
+        "White only": {
+          "average_precision": 0.012594358990145497,
+          "brier": 0.007941521092319959,
+          "confusion": {
+            "fn": 8,
+            "fp": 1064,
+            "tn": 1422,
+            "tp": 12
+          },
+          "false_positive_rate": 0.42799678197908286,
+          "fpr_ci95": [
+            0.40867268073979274,
+            0.44754306394880056
+          ],
+          "n": 2506,
+          "precision": 0.011152416356877323,
+          "prevalence": 0.007980845969672785,
+          "recall": 0.6,
+          "recall_ci95": [
+            0.3865815007622531,
+            0.781193467627183
+          ],
+          "roc_auc": 0.621349557522124
+        },
+        "unknown": {
+          "status": "suppressed"
+        }
+      },
+      "recall_gap": null,
+      "status": "descriptive_only"
+    },
+    "respondent_sex": {
+      "fpr_gap": 0.03717605004468272,
+      "groups": {
+        "Female": {
+          "average_precision": 0.014775138587127977,
+          "brier": 0.009230071281491751,
+          "confusion": {
+            "fn": 5,
+            "fp": 702,
+            "tn": 790,
+            "tp": 9
+          },
+          "false_positive_rate": 0.47050938337801607,
+          "fpr_ci95": [
+            0.44529094216333615,
+            0.4958792938392291
+          ],
+          "n": 1506,
+          "precision": 0.012658227848101266,
+          "prevalence": 0.009296148738379814,
+          "recall": 0.6428571428571429,
+          "recall_ci95": [
+            0.38764423103907397,
+            0.8365526824644587
+          ],
+          "roc_auc": 0.6190875143623132
+        },
+        "Male": {
+          "average_precision": 0.023222562262460538,
+          "brier": 0.008625969569086437,
+          "confusion": {
+            "fn": 5,
+            "fp": 689,
+            "tn": 901,
+            "tp": 9
+          },
+          "false_positive_rate": 0.43333333333333335,
+          "fpr_ci95": [
+            0.4091658177147623,
+            0.4578222074575395
+          ],
+          "n": 1604,
+          "precision": 0.012893982808022923,
+          "prevalence": 0.008728179551122194,
+          "recall": 0.6428571428571429,
+          "recall_ci95": [
+            0.38764423103907397,
+            0.8365526824644587
+          ],
+          "roc_auc": 0.6662174303683738
+        },
+        "unknown": {
+          "status": "suppressed"
+        }
+      },
+      "recall_gap": 0.0,
+      "status": "descriptive_only"
+    }
+  },
+  "validation_ap": {
+    "hist_gradient_boost": 0.029839322897236835,
+    "logistic": 0.08242175947266159,
+    "prior": 0.0034259611724400457
+  }
+}

@@ -1,0 +1,25 @@
+test_duplicate_refused (test_benchmark.BenchmarkTests.test_duplicate_refused) ... ok
+test_feature_allowlist (test_benchmark.BenchmarkTests.test_feature_allowlist) ... ok
+test_invalid_units_refused (test_benchmark.BenchmarkTests.test_invalid_units_refused) ... ok
+test_maturity_gap (test_benchmark.BenchmarkTests.test_maturity_gap) ... ok
+test_metrics_known (test_benchmark.BenchmarkTests.test_metrics_known) ... ok
+test_missing_demographics (test_benchmark.BenchmarkTests.test_missing_demographics) ... ok
+test_missing_target_refused (test_benchmark.BenchmarkTests.test_missing_target_refused) ... ok
+test_reproducibility (test_benchmark.BenchmarkTests.test_reproducibility) ... ok
+test_small_group_suppressed (test_benchmark.BenchmarkTests.test_small_group_suppressed) ... ok
+test_strict_sensitivity_excludes_partial_event (test_nsmo.CoverageTests.test_strict_sensitivity_excludes_partial_event) ... ok
+test_adapt_units_and_audit_only (test_nsmo.NSMOTests.test_adapt_units_and_audit_only) ... ok
+test_duplicate_rejected (test_nsmo.NSMOTests.test_duplicate_rejected) ... ok
+test_end_to_end_fictional_nsmo_shape (test_nsmo.NSMOTests.test_end_to_end_fictional_nsmo_shape) ... ok
+test_event_and_observation_window (test_nsmo.NSMOTests.test_event_and_observation_window) ... ok
+test_full_release_gate (test_nsmo.NSMOTests.test_full_release_gate) ... ok
+test_immature (test_nsmo.NSMOTests.test_immature) ... ok
+test_nonborrower_group_unknown (test_nsmo.NSMOTests.test_nonborrower_group_unknown) ... ok
+test_unknown_and_early_closure_not_negative (test_nsmo.NSMOTests.test_unknown_and_early_closure_not_negative) ... ok
+test_unknown_code_rejected (test_nsmo.NSMOTests.test_unknown_code_rejected) ... ok
+test_wilson_interval (test_nsmo.NSMOTests.test_wilson_interval) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 4.230s
+
+OK
